@@ -25,18 +25,18 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+  
+  <link href="_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/style.css?v=f498b009" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+  
+  <script defer src="_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="_static/documentation_options.js?v=5929fcd5"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
@@ -71,7 +71,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="search.html"
@@ -86,7 +87,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -142,10 +143,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -172,10 +173,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -348,7 +349,7 @@
 <dl class="py class">
 <dt class="sig sig-object py" id="enrobie.robie.addons.jinja2.RobieJinja2">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.robie.addons.jinja2.</span></span><span class="sig-name descname"><span class="pre">RobieJinja2</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">robie</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="enrobie.robie.html#enrobie.robie.robie.Robie" title="enrobie.robie.robie.Robie"><span class="pre">Robie</span></a></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/enrobie/robie/addons/jinja2.html#RobieJinja2"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.robie.addons.jinja2.RobieJinja2" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.parse.html#encommon.parse.jinja2.Jinja2" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Jinja2</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.parse.html#encommon.parse.jinja2.Jinja2" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Jinja2</span></code></a></p>
 <p>Parse the provided input and intelligently return value.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -388,7 +389,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -403,7 +404,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_c" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_c()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_c" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_c()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -418,7 +419,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_d" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_d()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_d" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_d()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -433,7 +434,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_e" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_e()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_e" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_e()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -448,7 +449,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_i" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_i()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_i" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_i()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -463,7 +464,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_w" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_w()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_w" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_w()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -484,7 +485,7 @@
 <p>Contain information for sharing using the Python queue.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enrobie.robie.addons.queue.RobieQueueItem.time">
-<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.23.1)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.robie.addons.queue.RobieQueueItem.time" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.24.0)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.robie.addons.queue.RobieQueueItem.time" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -579,7 +580,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -594,7 +595,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_c" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_c()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_c" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_c()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -609,7 +610,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_d" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_d()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_d" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_d()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -624,7 +625,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_e" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_e()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_e" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_e()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -639,7 +640,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_i" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_i()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_i" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_i()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -654,7 +655,7 @@
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_w" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_w()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_w" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_w()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -668,7 +669,7 @@
 <dl class="py class">
 <dt class="sig sig-object py" id="enrobie.robie.addons.RobieJinja2">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.robie.addons.</span></span><span class="sig-name descname"><span class="pre">RobieJinja2</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">robie</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="enrobie.robie.html#enrobie.robie.robie.Robie" title="enrobie.robie.robie.Robie"><span class="pre">Robie</span></a></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/enrobie/robie/addons/jinja2.html#RobieJinja2"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.robie.addons.RobieJinja2" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.parse.html#encommon.parse.jinja2.Jinja2" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Jinja2</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.parse.html#encommon.parse.jinja2.Jinja2" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Jinja2</span></code></a></p>
 <p>Parse the provided input and intelligently return value.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -743,7 +744,7 @@
 <p>Contain information for sharing using the Python queue.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enrobie.robie.addons.RobieQueueItem.time">
-<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.23.1)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.robie.addons.RobieQueueItem.time" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.24.0)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.robie.addons.RobieQueueItem.time" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -863,9 +864,9 @@
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+  
+  <script defer src="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -898,7 +899,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

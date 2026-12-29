@@ -25,18 +25,18 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+  
+  <link href="_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/style.css?v=f498b009" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+  
+  <script defer src="_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="_static/documentation_options.js?v=5929fcd5"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
@@ -71,7 +71,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="search.html"
@@ -86,7 +87,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -142,10 +143,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -172,10 +173,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -452,7 +453,7 @@ into the project from there. You can also view the source code.</section>
 <dl class="py class">
 <dt class="sig sig-object py" id="enrobie.robie.RobieConfig">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.robie.</span></span><span class="sig-name descname"><span class="pre">RobieConfig</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><span class="pre">dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">files</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#set" title="(in Python v3.15)"><span class="pre">set</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><span class="pre">dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><span class="pre">Any</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/enrobie/robie/config.html#RobieConfig"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.robie.RobieConfig" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.config.Config" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Config</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.config.Config" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Config</span></code></a></p>
 <p>Contain the configurations from the arguments and files.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -740,7 +741,7 @@ changes meant this breaks or breaks something else.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="enrobie.robie.params.RobieParams">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.robie.params.</span></span><span class="sig-name descname"><span class="pre">RobieParams</span></span><a class="reference internal" href="_modules/enrobie/robie/params/robie.html#RobieParams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.robie.params.RobieParams" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.Params" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Params</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.Params" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Params</span></code></a></p>
 <p>Process and validate the core configuration parameters.</p>
 <div class="pst-scrollable-table-container"><table class="table" id="id1">
 <caption><span class="caption-text">Fields</span><a class="headerlink" href="#id1" title="Link to this table">#</a></caption>
@@ -778,19 +779,19 @@ changes meant this breaks or breaks something else.</p>
 <td></td>
 </tr>
 <tr class="row-even"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">enconfig</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.ConfigParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.ConfigParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
 </tr>
 <tr class="row-odd"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">encrypts</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.crypts.html#encommon.crypts.params.CryptsParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">CryptsParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.crypts.html#encommon.crypts.params.CryptsParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">CryptsParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
 </tr>
 <tr class="row-even"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">enlogger</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.LoggerParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">LoggerParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.LoggerParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">LoggerParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
@@ -1647,7 +1648,7 @@ and are more isolated from internal core routines.</p>
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1662,7 +1663,7 @@ and are more isolated from internal core routines.</p>
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_c" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_c()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_c" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_c()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1677,7 +1678,7 @@ and are more isolated from internal core routines.</p>
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_d" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_d()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_d" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_d()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1692,7 +1693,7 @@ and are more isolated from internal core routines.</p>
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_e" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_e()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_e" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_e()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1707,7 +1708,7 @@ and are more isolated from internal core routines.</p>
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_i" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_i()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_i" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_i()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1722,7 +1723,7 @@ and are more isolated from internal core routines.</p>
 <dd><p>Pass the provided keyword arguments into logger object.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_w" title="(in encommon v0.23.1)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_w()</span></code></a>.</p>
+<p>Uses method <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/index.html#encommon.config.Logger.log_w" title="(in encommon v0.24.0)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">encommon.config.Logger.log_w()</span></code></a>.</p>
 </div>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1736,7 +1737,7 @@ and are more isolated from internal core routines.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="enrobie.robie.addons.RobieJinja2">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.robie.addons.</span></span><span class="sig-name descname"><span class="pre">RobieJinja2</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">robie</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="enrobie.robie.html#enrobie.robie.robie.Robie" title="enrobie.robie.robie.Robie"><span class="pre">Robie</span></a></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/enrobie/robie/addons/jinja2.html#RobieJinja2"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.robie.addons.RobieJinja2" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.parse.html#encommon.parse.jinja2.Jinja2" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Jinja2</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.parse.html#encommon.parse.jinja2.Jinja2" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Jinja2</span></code></a></p>
 <p>Parse the provided input and intelligently return value.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1811,7 +1812,7 @@ and are more isolated from internal core routines.</p>
 <p>Contain information for sharing using the Python queue.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enrobie.robie.addons.RobieQueueItem.time">
-<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.23.1)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.robie.addons.RobieQueueItem.time" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.24.0)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.robie.addons.RobieQueueItem.time" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -3613,12 +3614,12 @@ where enrobie children do not have consistent base.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="enrobie.plugins.StatusPluginItem">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.plugins.</span></span><span class="sig-name descname"><span class="pre">StatusPluginItem</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.23.1)"><span class="pre">Time</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">unique</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">group</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">title</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">icon</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#enrobie.plugins.StatusPluginIconParams" title="enrobie.plugins.StatusPluginIconParams"><span class="pre">StatusPluginIconParams</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Literal" title="(in Python v3.15)"><span class="pre">Literal</span></a><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'pending'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'normal'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'failure'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'unknown'</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/enrobie/plugins/status/common.html#StatusPluginItem"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.plugins.StatusPluginItem" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enrobie.plugins.</span></span><span class="sig-name descname"><span class="pre">StatusPluginItem</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.24.0)"><span class="pre">Time</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">unique</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">group</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">title</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">icon</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#enrobie.plugins.StatusPluginIconParams" title="enrobie.plugins.StatusPluginIconParams"><span class="pre">StatusPluginIconParams</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Literal" title="(in Python v3.15)"><span class="pre">Literal</span></a><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'pending'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'normal'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'failure'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'unknown'</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/enrobie/plugins/status/common.html#StatusPluginItem"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enrobie.plugins.StatusPluginItem" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
 <p>Contain the relevant status information for the entry.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enrobie.plugins.StatusPluginItem.time">
-<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.23.1)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.plugins.StatusPluginItem.time" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.times.html#encommon.times.time.Time" title="(in encommon v0.24.0)"><span class="pre">Time</span></a></span><a class="headerlink" href="#enrobie.plugins.StatusPluginItem.time" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
@@ -5328,9 +5329,9 @@ introduce required parameters outside of the parent.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+  
+  <script defer src="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -5363,7 +5364,7 @@ introduce required parameters outside of the parent.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
